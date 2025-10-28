@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git 'https://github.com/renga511/jenbmi.git'
+                git 'https://github.com/Aishu-59/jenbmi.git'
             }
         }
         stage('Build HTML') {
